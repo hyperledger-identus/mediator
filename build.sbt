@@ -227,8 +227,8 @@ lazy val mediator = project
       ExclusionRule("io.netty", "netty-transport-classes-kqueue"),
     ),
     libraryDependencies ++= Seq(
-      ("io.netty" % "netty-transport-native-epoll" % "4.2.21.Final").classifier("linux-x86_64"),
-      ("io.netty" % "netty-transport-native-epoll" % "4.2.21.Final").classifier("linux-aarch_64"),
+      ("io.netty" % "netty-transport-native-epoll" % "4.2.22.Final").classifier("linux-x86_64"),
+      ("io.netty" % "netty-transport-native-epoll" % "4.2.22.Final").classifier("linux-aarch_64"),
     ),
     Test / scalacOptions += "-Wconf:src=.*src_managed/test/scalapb/.*:s",
     Test / PB.protoSources += baseDirectory.value / "src" / "test" / "protobuf",
