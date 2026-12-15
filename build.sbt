@@ -33,9 +33,9 @@ lazy val V = new {
   val mongo = "1.1.0-pekko.noshaded.RC22"
   val embedMongo = "4.14.0"
   val munitZio = "0.1.1"
-  val zioTest = "2.1.27"
-  val zioTestSbt = "2.1.27"
-  val zioTestMagnolia = "2.1.27"
+  val zioTest = "2.1.28"
+  val zioTestSbt = "2.1.28"
+  val zioTestMagnolia = "2.1.28"
   val apollo = "1.8.8"
 
   // For WEBAPP
@@ -227,8 +227,8 @@ lazy val mediator = project
       ExclusionRule("io.netty", "netty-transport-classes-kqueue"),
     ),
     libraryDependencies ++= Seq(
-      ("io.netty" % "netty-transport-native-epoll" % "4.2.21.Final").classifier("linux-x86_64"),
-      ("io.netty" % "netty-transport-native-epoll" % "4.2.21.Final").classifier("linux-aarch_64"),
+      ("io.netty" % "netty-transport-native-epoll" % "4.2.22.Final").classifier("linux-x86_64"),
+      ("io.netty" % "netty-transport-native-epoll" % "4.2.22.Final").classifier("linux-aarch_64"),
     ),
     Test / scalacOptions += "-Wconf:src=.*src_managed/test/scalapb/.*:s",
     Test / PB.protoSources += baseDirectory.value / "src" / "test" / "protobuf",
