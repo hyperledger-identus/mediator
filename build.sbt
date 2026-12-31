@@ -33,9 +33,9 @@ lazy val V = new {
   val mongo = "1.1.0-pekko.noshaded.RC22"
   val embedMongo = "4.14.0"
   val munitZio = "0.1.1"
-  val zioTest = "2.1.28"
-  val zioTestSbt = "2.1.28"
-  val zioTestMagnolia = "2.1.28"
+  val zioTest = "2.2.0"
+  val zioTestSbt = "2.2.0"
+  val zioTestMagnolia = "2.2.0"
   val apollo = "1.8.8"
 
   // For WEBAPP
